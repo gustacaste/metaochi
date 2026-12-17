@@ -1,0 +1,1 @@
+{"Alice":{"aliases":["alice"],"device":"YOUR_ROUND_DEVICE_ID","for":"round"},"Bob":{"aliases":["bob","bobby"],"device":"YOUR_STICK_DEVICE_ID","for":"stick"},"_comment":"Copy to contacts.json and fill in your own people and Home Link device ids. contacts.json is git-ignored and never committed."}

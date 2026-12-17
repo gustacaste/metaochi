@@ -1,0 +1,31 @@
+# Generated / runtime output — never commit
+cache/
+__pycache__/
+*.pyc
+pages/tmp/
+pages/vid/
+pages/img/*
+!pages/img/showcase-sunset.jpg
+*.tmp
+
+# Personal media and message stores
+*.wav
+*.mp3
+*.mp4
+*.mjv
+family/messages.json
+family/audio/
+
+# Secrets and local configuration — never commit
+.env
+.env.*
+!.env.example
+contacts.json
+.gadget-token
+*.bak
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
